@@ -1,0 +1,44 @@
+n = int(input("Enter the number of key-value pairs: "))
+user_dict = {}
+
+for i in range(n):
+    key = input(f"Enter key {i + 1}: ")
+    val = int(input(f"Enter value for {key}: "))
+    user_dict[key] = val
+
+print("\n--- Dictionary Details ---")
+print("Created Dictionary:", user_dict)
+print("Data Type:", type(user_dict))
+print("Length of Dictionary:", len(user_dict))
+print("All Keys:", list(user_dict.keys()))
+print("All Values:", list(user_dict.values()))
+print("Maximum Value:", max(user_dict.values()))
+print("Minimum Value:", min(user_dict.values()))
+print("Sum of Values:", sum(user_dict.values()))
+
+search_key = input("\nEnter a key to search: ")
+if search_key in user_dict:
+    print(f"Value for '{search_key}': {user_dict[search_key]}")
+else:
+    print(f"'{search_key}' is not in the dictionary.")
+
+Output
+
+Enter the number of key-value pairs: 2
+Enter key 1: Data
+Enter value for Data: 89
+Enter key 2: Design 
+Enter value for Design : 99
+
+--- Dictionary Details ---
+Created Dictionary: {'Data': 89, 'Design ': 99}
+Data Type: <class 'dict'>
+Length of Dictionary: 2
+All Keys: ['Data', 'Design ']
+All Values: [89, 99]
+Maximum Value: 99
+Minimum Value: 89
+Sum of Values: 188
+
+Enter a key to search: Data
+Value for 'Data': 89

@@ -1,0 +1,43 @@
+n = int(input("Enter the number of elements: "))
+temp_list = []
+
+for i in range(n):
+    val = int(input(f"Enter element {i + 1}: "))
+    temp_list.append(val)
+
+user_tuple = tuple(temp_list)
+
+print("\n--- Tuple Details ---")
+print("Created Tuple:", user_tuple)
+print("Data Type:", type(user_tuple))
+print("Length of Tuple:", len(user_tuple))
+print("Maximum Value:", max(user_tuple))
+print("Minimum Value:", min(user_tuple))
+print("Sum of Elements:", sum(user_tuple))
+
+search_item = int(input("\nEnter an element to search: "))
+if search_item in user_tuple:
+    print(f"{search_item} found at index {user_tuple.index(search_item)}")
+    print(f"Total occurrences of {search_item}: {user_tuple.count(search_item)}")
+else:    print(f"{search_item} is not in the tuple.")
+
+
+
+Output
+
+Enter the number of elements: 3
+Enter element 1: 10
+Enter element 2: 20
+Enter element 3: 30
+
+--- Tuple Details ---
+Created Tuple: (10, 20, 30)
+Data Type: <class 'tuple'>
+Length of Tuple: 3
+Maximum Value: 30
+Minimum Value: 10
+Sum of Elements: 60
+
+Enter an element to search: 20
+20 found at index 1
+Total occurrences of 20: 1

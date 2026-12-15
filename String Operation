@@ -1,0 +1,121 @@
+def strlen(s):
+    counter = 0
+    while s[counter:]:
+        counte
+r += 1
+    return counter
+
+
+def strrev(s):
+    rstr = ""
+    l = strlen(s)
+    while l > 0:
+        rstr = rstr + s[l - 1]
+        l = l - 1
+    return rstr
+
+
+def strcat(st1, st2):
+    return st1 + st2
+
+
+def strcmp(st1, st2):
+    if st1 == st2:
+        print(st1 + " and " + st2 + " are same")
+    elif st1 > st2:
+        print(st1 + " comes after " + st2 + " in the dictionary")
+    else:
+        print(st1 + " comes before " + st2 + " in the dictionary")
+
+
+def strupr(s):
+    res = ""
+    for ch in s:
+        if 'a' <= ch <= 'z':
+            res += chr(ord(ch) - 32)
+        else:
+            res += ch
+    return res
+
+
+def strlwr(s):
+    res = ""
+    for ch in s:
+        if 'A' <= ch <= 'Z':
+            res += chr(ord(ch) + 32)
+        else:
+            res += ch
+    return res
+
+
+print("String Functions:")
+print("1. String Length")
+print("2. String Reverse")
+print("3. String Concatenation")
+print("4. String Comparison")
+print("5. Uppercase / Lowercase Conversion")
+print("6. Exit")
+
+while True:
+    n = int(input("\nEnter your choice: "))
+
+    if n == 1:
+        s = input("Enter a String: ")
+        print("Length of the string is:", strlen(s))
+    elif n == 2:
+        s = input("Enter a string: ")
+        print("Reversed String is:", strrev(s))
+    elif n == 3:
+        str1 = input("Enter the first string: ")
+        str2 = input("Enter the second String: ")
+        print("Concatenated string is:", strcat(str1, str2))
+    elif n == 4:
+        str1 = input("Enter the first string: ")
+        str2 = input("Enter the second String: ")
+        strcmp(str1, str2)
+    elif n == 5:
+        s = input("Enter a string: ")
+        print("Uppercase:", strupr(s))
+        print("Lowercase:", strlwr(s))
+    elif n == 6:
+        print("Exited")
+        break
+    else:
+        print("Invalid Choice")
+
+Output 
+
+String Functions:
+1. String Length
+2. String Reverse
+3. String Concatenation
+4. String Comparison
+5. Uppercase / Lowercase Conversion
+6. Exit
+
+Enter your choice: 1
+Enter a String: python
+Length of the string is: 6
+
+Enter your choice: 2
+Enter a string: became
+Reversed String is: emaceb
+
+Enter your choice: 3
+Enter the first string: hello
+Enter the second String: welcome
+Concatenated string is: hellowelcome
+
+Enter your choice: 4
+Enter the first string: blue
+Enter the second String: yellow
+blue comes before yellow in the dictionary
+  
+
+Enter your choice: 5
+Enter a string: program
+Uppercase: PROGRAM
+Lowercase: program
+
+Enter your choice: 6
+Exited

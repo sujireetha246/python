@@ -1,0 +1,75 @@
+def add(a, b):
+    return a + b
+
+def sub(c, d):
+    return c - d
+
+def mul(e, f):
+    return e * f
+
+def div(g, h):
+    return g / h
+
+print("=================")
+print("1. TO PERFORM ADDITION")
+print("2. TO PERFORM SUBTRACTION")
+print("3. TO PERFORM MULTIPLICATION")
+print("4. TO PERFORM DIVISION")
+print("5. Exit")
+print("=================")
+
+while True:
+    choice = int(input("\nEnter your choice: "))
+    if choice == 1:
+        a = int(input("Enter the 1st value: "))
+        b = int(input("Enter the 2nd value: "))
+        print("Addition =", add(a, b))
+    elif choice == 2:
+        c = int(input("Enter the 1st value: "))
+        d = int(input("Enter the 2nd value: "))
+        print("Subtraction =", sub(c, d))
+    elif choice == 3:
+        e = int(input("Enter the 1st value: "))
+        f = int(input("Enter the 2nd value: "))
+        print("Multiplication =", mul(e, f))
+    elif choice == 4:
+        g = int(input("Enter the 1st value: "))
+        h = int(input("Enter the 2nd value: "))
+        if h != 0:
+            print("Division =", div(g, h))
+        else:
+            print("Error: Division by zero is not possible")
+    elif choice == 5:
+        print("Exited")
+        break
+    else:
+        print("Wrong choice")
+
+
+
+Output
+=================
+1. TO PERFORM ADDITION
+2. TO PERFORM SUBTRACTION
+3. TO PERFORM MULTIPLICATION
+4. TO PERFORM DIVISION
+5. Exit
+=================
+
+Enter your choice: 1
+Enter the 1st value: 15
+Enter the 2nd value: 5
+Addition = 20
+
+Enter your choice: 3
+Enter the 1st value: 4
+Enter the 2nd value: 6
+Multiplication = 24
+
+Enter your choice: 4
+Enter the 1st value: 10
+Enter the 2nd value: 0
+Error: Division by zero is not possible
+
+Enter your choice: 5
+Exited.
